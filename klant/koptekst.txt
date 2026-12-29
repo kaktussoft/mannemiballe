@@ -1,0 +1,6 @@
+<!-- Zet hier uw eigen informatie. Wordt getoond als koptekst op alle pagina's -->
+<div style="text-align:center;"><div id="ks_clubnaam">Biljartclub Mannemiballe</div>
+<h2>Winnaar 1e halve finale: Robert van Weert</h2>
+<p>na overwinningen op Albert en JanL</p>
+<button style="margin-bottom:1em" type="button" class="btn btn-primary d-print-none" onclick="window.print()">Printen / PDF</button>
+</div>

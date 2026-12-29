@@ -1,0 +1,22 @@
+<div style="text-align:center;">
+  <img src="klant/biljartfunny.jpg" alt="welkomMMB" style="display:block; width:60%; max-width:600px; height:auto; margin:20px auto 15px auto;">
+  
+  <div style="max-width: 450px; margin: 0 auto 18px auto; font-size: 14.5px; line-height: 1.45; color: #222;">
+    <p style="margin: 0;">
+      Wij bestaan al sinds 1974 en nog altijd staan gezelligheid en plezier voorop. Thuisbasis is Sportcafé De Weijer in Mierlo waar we een eigen biljarttafel hebben. Onze libre-competitie bestaat uit 6 periodes met onderlinge wedstrijden van 20 beurten.
+    </p>
+  </div>
+
+  <div style="max-width: 400px; margin: 0 auto 20px auto; font-size: 14px; line-height: 1.4; color: #444;">
+    <p style="margin: 0;"><strong>Contact:</strong> mannemiballe@outlook.com</p>
+  </div>
+
+  <div style="text-align:center;">
+    <img src="klant/mmb4.jpg" alt="Biljartclub Mannemiballe" style="display:block; margin:0 auto 3px auto;">
+    <strong style="font-size: 14px;">Mierlo <span id="huidig_jaar"></span></strong>
+  </div>
+</div>
+
+<script>
+  document.getElementById('huidig_jaar').textContent = new Date().getFullYear();
+</script>
